@@ -4,11 +4,11 @@ class CodeBuster < Formula
   license "MIT"
 
   if OS.mac?
-    url "https://github.com/tool-bunker/code-buster/releases/download/v0.16.0/code-buster-macos-arm64.tar.gz"
-    sha256 "5d01dadd981e1b8e799a169ed92c3c8f95f6c2da01b89962fdfc02b7667d880d"
+    url "https://github.com/tool-bunker/code-buster/releases/download/v1.0.0/code-buster-macos-arm64.tar.gz"
+    sha256 "533e549e35e91536d40c304e8232101da5124ae255900522c637c30838c7cfb1"
   else
-    url "https://github.com/tool-bunker/code-buster/releases/download/v0.16.0/code-buster-linux-x64.tar.gz"
-    sha256 "5cc9e8d94b31d47e98dc2c8ec86f16f67967d3d1e4ad49327d23141fc79fd60c"
+    url "https://github.com/tool-bunker/code-buster/releases/download/v1.0.0/code-buster-linux-x64.tar.gz"
+    sha256 "5f436d20d13af1db55aef5f2327613809ee7000844f272ca2710fdcb7da7533a"
   end
 
   depends_on arch: :arm64 if OS.mac?
@@ -19,6 +19,6 @@ class CodeBuster < Formula
   end
 
   test do
-    assert_match "cb 0.16.0", shell_output("#{bin}/cb version")
+    assert_match "cb 1.0.0", shell_output("#{bin}/cb version")
   end
 end
